@@ -1,5 +1,3 @@
-# Migration to Mendix 9
-
 In Mendix 9, this widget is no longer needed, since the performance of filter nanoflows has been greatly improved. To migrate from FilterView to using filter nanoflows, keep your helper object and context, but replace the FilterView widget with a listview, sourced by nanoflow.
 
 ![Migration Example](https://github.com/cdcharlebois/searchable-listview-native/blob/main/README.assets/migration.png?raw=true)
